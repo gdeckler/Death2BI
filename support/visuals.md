@@ -1,0 +1,1 @@
+Open Compatibility on the imported report. Find the affected visual and read its error. Compare Report pages with the imported Semantic model to check whether the needed data is available. Conversion depends on the visual type, DAX features and source data, even when the example report renders successfully.
