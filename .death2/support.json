@@ -1,0 +1,168 @@
+{
+  "id": "death2bi",
+  "repo": "Death2BI",
+  "repoId": 1423848249,
+  "ownerId": 14352511,
+  "name": "Death 2 BI",
+  "aliases": [
+    "D2BI"
+  ],
+  "platform": "windows-x64",
+  "lifecycle": "public",
+  "manual": ".death2/support.json",
+  "stable": "0.24.34",
+  "versions": [
+    {
+      "label": "0.24.34",
+      "channel": "stable",
+      "commit": "d7143d4f0ef5a9420c7a65adf20d4c7430d4164c",
+      "tag": null,
+      "date": null
+    }
+  ],
+  "documents": [
+    {
+      "id": "install",
+      "title": "Install the standalone Windows application",
+      "keywords": "Python 3.13 pip venv requirements dependency installation fails",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "installation",
+      "source": "0.24.34",
+      "scope": {
+        "exact": "0.24.34"
+      },
+      "path": "support/install.md"
+    },
+    {
+      "id": "start",
+      "title": "Start or restart the standalone server",
+      "keywords": "start.cmd virtual environment browser 8765 server.py",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "0.24.34",
+      "scope": {
+        "exact": "0.24.34"
+      },
+      "path": "support/start.md"
+    },
+    {
+      "id": "conflict",
+      "title": "Resolve Windows error 10048",
+      "keywords": "port conflict address already in use runtime lease",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "0.24.34",
+      "scope": {
+        "exact": "0.24.34"
+      },
+      "path": "support/conflict.md"
+    },
+    {
+      "id": "docker",
+      "title": "Build and start with Docker Desktop",
+      "keywords": "desktop-linux compose daemon context container 8766",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "installation",
+      "source": "0.24.34",
+      "scope": {
+        "exact": "0.24.34"
+      },
+      "path": "support/docker.md"
+    },
+    {
+      "id": "import",
+      "title": "Import a PBIX or a complete PBIP project",
+      "keywords": "upload project pointer folder ZIP Parquet data limit",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "0.24.34",
+      "scope": {
+        "exact": "0.24.34"
+      },
+      "path": "support/import.md"
+    },
+    {
+      "id": "visuals",
+      "title": "Investigate visuals that fail to convert",
+      "keywords": "compatibility errors custom visual DAX unsupported",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "0.24.34",
+      "scope": {
+        "exact": "0.24.34"
+      },
+      "path": "support/visuals.md"
+    },
+    {
+      "id": "storage",
+      "title": "Move the report folder through Administration",
+      "keywords": "relocate storage validate location copy report count",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "0.24.34",
+      "scope": {
+        "exact": "0.24.34"
+      },
+      "path": "support/storage.md"
+    },
+    {
+      "id": "missing",
+      "title": "Find missing reports after an update",
+      "keywords": "empty library D2BI_STATE_DIR workspace owner filter volume",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "0.24.34",
+      "scope": {
+        "exact": "0.24.34"
+      },
+      "path": "support/missing.md"
+    },
+    {
+      "id": "mount",
+      "title": "Recover unavailable report storage at startup",
+      "keywords": "permission denied Docker bind mount UID GID disk",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "0.24.34",
+      "scope": {
+        "exact": "0.24.34"
+      },
+      "path": "support/mount.md"
+    },
+    {
+      "id": "backup",
+      "title": "Back up and restore application state",
+      "keywords": "backup hidden files custom visuals rollback paths",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "0.24.34",
+      "scope": {
+        "exact": "0.24.34"
+      },
+      "path": "support/backup.md"
+    },
+    {
+      "id": "update",
+      "title": "Update Docker when the old version still opens",
+      "keywords": "rebuild image recreate container compose persistent state",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "0.24.34",
+      "scope": {
+        "exact": "0.24.34"
+      },
+      "path": "support/update.md"
+    }
+  ]
+}

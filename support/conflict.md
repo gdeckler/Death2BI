@@ -1,0 +1,1 @@
+Check for an instance that is already running. Open that instance or stop it normally before starting another server. Two instances cannot listen on the same address and port. Changing the port alone will not let two servers use the same state directory because it has a single-server lease.
